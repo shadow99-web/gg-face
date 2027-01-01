@@ -13,11 +13,13 @@ word by word as you scroll.
     sitemap.xml     same
     README.md       this
 
-## Deploy (Firebase Hosting)
+## Live at
 
-    firebase deploy --only hosting
+    https://shadow99-web.github.io/gg-face/
 
-or drop the four things above into the folder `firebase.json` points at.
+GitHub Pages serves this repo from `main` / root (Settings → Pages). Push to `main` and
+the site updates. The canonical, og:url, og:image, JSON-LD, robots.txt and sitemap.xml
+all point at that URL - if the site ever moves, those are the six places to change.
 
 ## What to fill in
 

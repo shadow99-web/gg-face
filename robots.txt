@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sushant-simply-official.web.app/sitemap.xml
+Sitemap: https://shadow99-web.github.io/gg-face/sitemap.xml
